@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #0b0b0b;
+  --color-dark-surface: #111111;
+  --color-dark-card: #151515;
+  --color-dark-border: #222222;
+  --color-gold: #d4af37;
+  --color-gold-hover: #e0c055;
+  --color-gold-light: #f5df93;
+  --color-gold-dark: #b08d23;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b5b5b5;
+  --color-text-muted: #888888;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-dark-bg);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+
+  /* Strict 4px top border, soft shadow, strict zoom */
+  .card-gold {
+    position: relative;
+    overflow: hidden;
+    border-top: 4px solid var(--color-gold);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+  }
+
+  .card-gold:hover {
+    transform: scale(0.97);
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.1);
+  }
+
+  .btn-zoom {
+    transition: transform 0.25s ease-out;
+  }
+
+  .btn-zoom:hover {
+    transform: scale(0.97);
+  }
+
+  .btn-zoom:active {
+    transform: scale(0.95);
+  }
+}
