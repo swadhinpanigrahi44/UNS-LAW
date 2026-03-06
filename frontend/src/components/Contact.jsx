@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { MapPin, Phone, Mail, Clock, Shield, Scale, Award } from 'lucide-react'
+import LocationMap from './LocationMap'
 
 export default function Contact() {
     return (
@@ -30,6 +31,7 @@ export default function Contact() {
 
                     {/* LEFT COLUMN: OFFICE INFO */}
                     <motion.div
+                        id="contact-info"
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
@@ -93,22 +95,13 @@ export default function Contact() {
                             </div>
                         </div>
 
-                        {/* Map Block */}
-                        <div className="h-48 rounded-sm overflow-hidden border border-dark-border relative bg-dark-surface flex items-center justify-center">
-                            <div className="absolute inset-0 bg-[#0f0f0f] opacity-80"
-                                style={{
-                                    backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23222222' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
-                                }}>
-                            </div>
-                            <div className="z-10 flex flex-col items-center">
-                                <MapPin className="w-8 h-8 text-gold drop-shadow-lg mb-2" fill="currentColor" fillOpacity="0.2" />
-                                <span className="text-white text-xs font-bold tracking-widest uppercase bg-dark-bg/80 px-3 py-1 rounded backdrop-blur-sm border border-dark-border">Bhubaneswar</span>
-                            </div>
-                        </div>
+                        {/* Google Map */}
+                        <LocationMap />
                     </motion.div>
 
                     {/* RIGHT COLUMN: CONSULTATION FORM */}
                     <motion.div
+                        id="consultation-form"
                         initial={{ opacity: 0, x: 30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}

@@ -6,7 +6,7 @@ const navLinks = [
     { label: 'HOME', href: '#home' },
     { label: 'ABOUT', href: '#about' },
     { label: 'PRACTICE AREAS', href: '#practice-areas' },
-    { label: 'CONTACT', href: '#contact' },
+    { label: 'CONTACT', href: '#contact-info' },
 ]
 
 export default function Navbar() {
@@ -54,7 +54,7 @@ export default function Navbar() {
 
                 {/* CTA Button */}
                 <a
-                    href="#booking"
+                    href="#consultation-form"
                     className="btn-zoom hidden lg:inline-flex items-center px-8 py-4 border-[3px] border-gold text-gold text-[13px] font-black tracking-[0.25em] relative overflow-hidden group hover:text-dark-bg bg-transparent"
                 >
                     <span className="relative z-10 transition-colors duration-300 group-hover:text-dark-bg">BOOK CONSULTATION</span>
@@ -93,7 +93,7 @@ export default function Navbar() {
                                 </a>
                             ))}
                             <a
-                                href="#booking"
+                                href="#consultation-form"
                                 onClick={() => setMobileOpen(false)}
                                 className="btn-zoom inline-flex items-center justify-center px-8 py-4 border-2 border-gold text-gold text-sm font-black tracking-[0.25em] hover:bg-gold hover:text-dark-bg mt-4 bg-transparent transition-all duration-300"
                             >
