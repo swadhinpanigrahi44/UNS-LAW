@@ -4,7 +4,7 @@ import { Scale, MapPin, Phone, Mail, Linkedin, Instagram, Navigation } from 'luc
 const quickLinks = [
     { label: 'Home', href: '#home' },
     { label: 'About', href: '#about' },
-    { label: 'Practice Areas', href: '#practice-areas' },
+    { label: 'Practice Areas', href: '#practice' },
     { label: 'Case Experience', href: '#' },
     { label: 'Booking', href: '#booking' },
     { label: 'Blog', href: '#' },
@@ -77,7 +77,7 @@ export default function Footer() {
                             {practiceLinks.map((item) => (
                                 <li key={item}>
                                     <a
-                                        href="#practice-areas"
+                                        href="#practice"
                                         className="text-text-secondary text-base font-bold tracking-wide hover:text-gold transition-colors duration-300 flex w-fit"
                                     >
                                         {item}

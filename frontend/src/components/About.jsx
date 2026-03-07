@@ -118,16 +118,15 @@ export default function About() {
                             </div>
                         </div>
 
-                        {/* Call To Action Buttons */}
                         <div className="flex flex-col gap-4 max-w-sm mt-4">
                             <a
-                                href="#booking"
+                                href="#book-consultation"
                                 className="btn-zoom w-full flex items-center justify-center px-8 py-4 bg-gold text-[#0f0f0f] text-xs font-bold tracking-[0.2em] uppercase"
                             >
                                 Book Consultation
                             </a>
                             <a
-                                href="#practice-areas"
+                                href="#practice"
                                 className="btn-zoom w-full flex items-center justify-center px-8 py-4 border border-dark-border bg-dark-surface text-text-secondary text-xs font-bold tracking-[0.2em] uppercase hover:border-gold hover:text-gold transition-colors"
                             >
                                 View Practice Areas

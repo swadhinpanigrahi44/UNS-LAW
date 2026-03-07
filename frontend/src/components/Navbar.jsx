@@ -5,13 +5,27 @@ import { motion, AnimatePresence } from 'framer-motion'
 const navLinks = [
     { label: 'HOME', href: '#home' },
     { label: 'ABOUT', href: '#about' },
-    { label: 'PRACTICE AREAS', href: '#practice-areas' },
-    { label: 'CONTACT', href: '#contact-info' },
+    { label: 'PRACTICE AREAS', href: '#practice' },
+    { label: 'CONTACT', href: '#contact' },
 ]
 
 export default function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false)
     const [scrolled, setScrolled] = useState(false)
+
+    const handleMobileNavClick = (e, href) => {
+        e.preventDefault()
+        setMobileOpen(false)
+
+        setTimeout(() => {
+            const targetId = href.replace(/.*#/, '')
+            const elem = document.getElementById(targetId)
+            if (elem) {
+                elem.scrollIntoView({ behavior: 'smooth' })
+                window.history.pushState(null, '', href)
+            }
+        }, 300)
+    }
 
     // Subtle border only when scrolled
     useEffect(() => {
@@ -54,7 +68,7 @@ export default function Navbar() {
 
                 {/* CTA Button */}
                 <a
-                    href="#consultation-form"
+                    href="#book-consultation"
                     className="btn-zoom hidden lg:inline-flex items-center px-8 py-4 border-[3px] border-gold text-gold text-[13px] font-black tracking-[0.25em] relative overflow-hidden group hover:text-dark-bg bg-transparent"
                 >
                     <span className="relative z-10 transition-colors duration-300 group-hover:text-dark-bg">BOOK CONSULTATION</span>
@@ -86,15 +100,15 @@ export default function Navbar() {
                                 <a
                                     key={link.label}
                                     href={link.href}
-                                    onClick={() => setMobileOpen(false)}
+                                    onClick={(e) => handleMobileNavClick(e, link.href)}
                                     className="text-lg font-black tracking-[0.2em] text-text-secondary hover:text-gold transition-colors block"
                                 >
                                     {link.label}
                                 </a>
                             ))}
                             <a
-                                href="#consultation-form"
-                                onClick={() => setMobileOpen(false)}
+                                href="#book-consultation"
+                                onClick={(e) => handleMobileNavClick(e, '#book-consultation')}
                                 className="btn-zoom inline-flex items-center justify-center px-8 py-4 border-2 border-gold text-gold text-sm font-black tracking-[0.25em] hover:bg-gold hover:text-dark-bg mt-4 bg-transparent transition-all duration-300"
                             >
                                 BOOK CONSULTATION

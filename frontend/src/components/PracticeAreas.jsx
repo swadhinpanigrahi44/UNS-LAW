@@ -24,7 +24,7 @@ const practiceAreas = [
 
 export default function PracticeAreas() {
     return (
-        <section id="practice-areas" className="py-32 lg:py-48 bg-dark-bg">
+        <section id="practice" className="py-32 lg:py-48 bg-dark-bg">
             <motion.div
                 initial="hidden"
                 whileInView="visible"

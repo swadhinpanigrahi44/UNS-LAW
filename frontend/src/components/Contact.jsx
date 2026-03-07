@@ -31,7 +31,7 @@ export default function Contact() {
 
                     {/* LEFT COLUMN: OFFICE INFO */}
                     <motion.div
-                        id="contact-info"
+                        id="contact"
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
@@ -101,7 +101,7 @@ export default function Contact() {
 
                     {/* RIGHT COLUMN: CONSULTATION FORM */}
                     <motion.div
-                        id="consultation-form"
+                        id="book-consultation"
                         initial={{ opacity: 0, x: 30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
